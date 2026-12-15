@@ -1,10 +1,13 @@
 import julieHeadshot from '../../imports/Julie Gerrard 2026 Headshot.png';
+import naveenHeadshot from '../../imports/NaveenValeti-Black (1).jpg';
 
 export interface Article {
   slug: string;
   title: string;
   h1Html: string;
   description: string;
+  excerpt?: string;
+  ogImage?: string;
   category: string;
   date: string;
   dateIso: string;
@@ -22,6 +25,105 @@ export interface Article {
 }
 
 export const ARTICLES: Article[] = [
+  {
+    slug: 'giving-back-central-texas-food-bank',
+    title: '3,833 meals. Our first step in giving back.',
+    h1Html: `3,833 meals.<br><span class="gold text-[#EAB308] font-semibold">Our first step in giving back.</span>`,
+    description:
+      'On November 6, the VRN Technologies team volunteered at Central Texas Food Bank and helped put together 3,833 meals. Part 1 of our Giving Back series.',
+    excerpt:
+      "Our team spent a day at Central Texas Food Bank and helped put together 3,833 meals. It's a small start, and the first post in a series about how VRN gives back.",
+    ogImage: '/images/insights/giving-back-og-1200x628.jpg',
+    category: 'Insights · Giving Back, Part 1',
+    date: 'December 14, 2026',
+    dateIso: '2026-12-14',
+    readTime: '4 min read',
+    author: {
+      name: 'Naveen Valeti',
+      role: 'Founder & CEO, VRN Technologies',
+      image: naveenHeadshot,
+      linkedin: 'https://www.linkedin.com/in/naveenvaleti/',
+      initials: 'NV',
+    },
+    body: `
+      <p class="lead">We have a lot to be thankful for this year. But when I think about Thanksgiving, it usually comes down to one moment. This year, it was a day our team spent at Central Texas Food Bank.</p>
+
+      <p>This is the first post in <strong>Giving Back</strong>, a series where we share the small steps VRN Technologies is taking to give back to our community. I'm starting it not to show off, but to keep an honest record of what we do, and to keep doing it, year after year.</p>
+
+      <h2>A day at the food bank</h2>
+      <p>On November 6, a group from our team spent the day at Central Texas Food Bank. We thought we'd help out for a few hours. At the end of the day, the food bank told us our group had helped put together <strong>3,833 meals</strong> for families in our area.</p>
+
+      <figure>
+        <img src="/images/insights/giving-back-central-texas-food-bank.jpg" alt="VRN Technologies team members holding a Central Texas Food Bank check for 3,833 meals, dated November 6, 2026" width="1600" height="900" loading="lazy">
+        <figcaption>Our team at Central Texas Food Bank on November 6, 2026. The check isn't for dollars. It's for 3,833 meals.</figcaption>
+      </figure>
+
+      <p>Most group volunteers there work in the warehouse, where they inspect, sort and pack food for distribution.<sup><a href="#refs">3</a></sup> That's what we did. Nothing glamorous. Just a room full of people working side by side, and at the end, a number that meant something.</p>
+
+      <h2>Why it matters here at home</h2>
+      <p>Hunger in Central Texas is closer than most of us think:</p>
+      <ul class="plain">
+        <li>About 17% of people in the food bank's 21-county service area were food insecure in 2024. That's roughly 593,860 of our neighbors.<sup><a href="#refs">1</a></sup></li>
+        <li>In Travis County alone, it was nearly 18%, about 235,440 people.<sup><a href="#refs">1</a></sup></li>
+        <li>Children make up nearly 30% of the region's food-insecure population.<sup><a href="#refs">1</a></sup></li>
+        <li>This year, the food bank lost $5.5 million in funding for food purchasing.<sup><a href="#refs">2</a></sup></li>
+      </ul>
+      <p>These aren't faraway numbers. They are families in the same towns where our team lives, works and sends kids to school. Next to them, 3,833 meals feels both meaningful and small, and both of those are true.</p>
+
+      <h2>The path others showed me</h2>
+      <p>Over the years, friends of mine who were already entrepreneurs showed me what giving back can look like. Some of them support local law enforcement and fire departments. Some organize blood drives. Some give to food banks. They never made a big deal of it. They just did it, quietly and regularly.</p>
+      <p>I learned a lot from watching them. But this was different. This was the first time we did something like this as a company, together.</p>
+      <p>That changed something for me. When a team gives its time side by side, it stops being one person's good deed. It becomes part of who the company is.</p>
+
+      <h2>Why a growing company should start now</h2>
+      <p>Corporate social responsibility can sound like something only large companies do, with big budgets and annual reports. I don't think that's true.</p>
+      <p>VRN has grown a lot. We made the Inc. 5000 list again this year, our fifth year in a row.<sup><a href="#refs">8</a></sup> We got some recognition along the way and added a few new contracts. We're thankful for all of it.</p>
+
+      <div class="pull">If we wait until we're "big enough" to give back, we may never start.</div>
+
+      <p>Growth is exactly when habits form. So we're starting now, while we're still growing, with what we have: our time, our team and a small part of our success. It won't always be big. It doesn't need to be. It needs to be real, and it needs to keep happening.</p>
+
+      <h2>How you can take part</h2>
+      <p>If you run a team or a company of any size, this is easier to start than you might think. Here's what Central Texas Food Bank offers:</p>
+      <div class="stance">
+        <div class="item"><h3>Volunteer as a group</h3><p>Group shifts are available in Austin and Waco. Most groups work in the warehouse, inspecting, sorting and packing food.<sup><a href="#refs">3</a></sup></p></div>
+        <div class="item"><h3>Bring your workplace</h3><p>The food bank has a program built for workplace volunteer groups.<sup><a href="#refs">4</a></sup></p></div>
+        <div class="item"><h3>Host a virtual food drive</h3><p>If volunteer shifts are full, the food bank suggests a virtual food drive. The money goes where the need is greatest.<sup><a href="#refs">5</a></sup></p></div>
+        <div class="item"><h3>Match your employees</h3><p>Companies can match employee gifts or volunteer time.<sup><a href="#refs">6</a></sup></p></div>
+        <div class="item"><h3>Give directly</h3><p>Donations help the food bank buy and move food across its 21 counties.<sup><a href="#refs">7</a></sup></p></div>
+      </div>
+      <p>Pick one. Put a date on the calendar. That's how we started.</p>
+
+      <h2>What comes next</h2>
+      <p>This is a small start. It's the first thing we've done like this as a company, and I want it to be the first of many.</p>
+      <p>Our next step will be with Austin Community College. Supporting students in our area who are building their careers feels like the right next step for a company like ours. I'll share more when it happens, in the next post in this series.</p>
+      <p>That's the promise of this series. Not big announcements. Just small, honest signs of a company saying thank you for the opportunities it has been given, even when those signs are small. We want to do this year after year.</p>
+
+      <h2>Thank you</h2>
+      <p>Thank you to our clients for trusting us this year, to our consultants for the work they do every day, and to our team in the US and offshore, who work hard, stay late, and still made time for this. None of this year happens without all of you.</p>
+      <p>And thank you to the people at <a href="https://www.centraltexasfoodbank.org/" target="_blank" rel="noopener noreferrer">Central Texas Food Bank</a>, who do this every day.</p>
+      <p>Happy Thanksgiving to you and your families.</p>
+      <p><strong>Naveen</strong></p>
+    `,
+    refs: `
+      <h2>Sources</h2>
+      <ol>
+        <li><a href="https://www.axios.com/local/austin/2026/08/12/report-over-1-in-6-central-texans-face-food-insecurity" target="_blank" rel="noopener noreferrer">Axios Austin — Over 1 in 6 Central Texans face food insecurity, citing Feeding America's Map the Meal Gap (Aug 2026)</a></li>
+        <li><a href="https://www.texastribune.org/2026/09/03/texas-food-banks-struggle-federal-cuts/" target="_blank" rel="noopener noreferrer">The Texas Tribune — Texas food banks struggle with federal cuts (Sept 2026)</a></li>
+        <li><a href="https://www.centraltexasfoodbank.org/get-involved/volunteer/volunteer-group" target="_blank" rel="noopener noreferrer">Central Texas Food Bank — Volunteer as a Group</a></li>
+        <li><a href="https://www.centraltexasfoodbank.org/page/workplace-groups" target="_blank" rel="noopener noreferrer">Central Texas Food Bank — Workplace Volunteer Groups</a></li>
+        <li><a href="https://centraltexasfoodbank.org/get-involved/volunteer" target="_blank" rel="noopener noreferrer">Central Texas Food Bank — Volunteer</a></li>
+        <li><a href="https://www.centraltexasfoodbank.org/node/11" target="_blank" rel="noopener noreferrer">Central Texas Food Bank — Partner With Us</a></li>
+        <li><a href="https://www.centraltexasfoodbank.org/donate" target="_blank" rel="noopener noreferrer">Central Texas Food Bank — Donate</a></li>
+        <li><a href="https://www.inc.com/profile/vrn-technologies" target="_blank" rel="noopener noreferrer">Inc. — VRN Technologies, Inc. 5000 company profile</a></li>
+      </ol>
+    `,
+    ctaHtml: `
+      <h2>Want to give back alongside us? <span class="gold text-[#EAB308] font-semibold">Let's talk.</span></h2>
+      <p>VRN Technologies — Giving Back series, Part 1. More to come.</p>
+      <a class="btn-gold" href="/contact">Get in Touch →</a>
+    `,
+  },
   {
     slug: 'contract-roles-career-move',
     title: "Contract isn't a consolation prize",

@@ -14,6 +14,12 @@ export default function ArticleDetail() {
       if (metaDesc) {
         metaDesc.setAttribute('content', article.description);
       }
+      if (article.ogImage) {
+        const ogImg = document.querySelector('meta[property="og:image"]');
+        if (ogImg) ogImg.setAttribute('content', article.ogImage);
+        const twImg = document.querySelector('meta[property="twitter:image"]');
+        if (twImg) twImg.setAttribute('content', article.ogImage);
+      }
       window.scrollTo(0, 0);
     }
   }, [article]);
@@ -212,6 +218,36 @@ export default function ArticleDetail() {
           .client-article a:hover {
             color: #1e40af;
           }
+          .client-article figure {
+            margin: 32px 0 30px;
+          }
+          .client-article figure img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border: 1px solid #E2E8F0;
+          }
+          .client-article figcaption {
+            font-size: 14px;
+            color: #64748B;
+            line-height: 1.5;
+            margin-top: 10px;
+            padding-left: 12px;
+            border-left: 3px solid #EAB308;
+          }
+          .client-article ul.plain {
+            margin: 0 0 22px;
+            padding-left: 22px;
+            list-style: disc;
+          }
+          .client-article ul.plain li {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #1E293B;
+          }
+          .client-article ul.plain li::marker {
+            color: #EAB308;
+          }
           .client-refs {
             max-width: 720px;
             margin: 0 auto;
@@ -263,6 +299,20 @@ export default function ArticleDetail() {
             height: 56px;
             border-radius: 50%;
             object-fit: cover;
+            flex: 0 0 auto;
+          }
+          .client-author .av-initials {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: #0F172A;
+            color: #EAB308;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             flex: 0 0 auto;
           }
           .client-author .nm {

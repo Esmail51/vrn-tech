@@ -16,6 +16,27 @@ export default function Careers() {
 
   const openRoles = [
     {
+      title: 'Data Engineers',
+      type: 'Full-Time / Permanent',
+      location: 'Cedar Park, TX & Various U.S. Locations',
+      vertical: 'Data & AI',
+      desc: "Design, build, and maintain scalable data pipelines and ETL workflows to process large-scale datasets across distributed storage systems. Develop Spark SQL applications to transform and load data into downstream systems. Provision and manage cloud infrastructure and Step Functions to support high-performance data processing. Implement automated testing and monitoring to ensure pipeline reliability and data quality. Skills Required: AWS CloudWatch, Python, PySpark, Apache Spark, Hive, HDFS, Amazon S3, EMR, Glue, and Lambda. Bachelor's degree in Science, Technology, or Engineering (any) with 2 years of experience in the job offered or related occupation is required. Work location: Cedar Park, TX and various unanticipated locations throughout the U.S."
+    },
+    {
+      title: 'Application Developers',
+      type: 'Full-Time / Permanent',
+      location: 'Cedar Park, TX & Various U.S. Locations',
+      vertical: 'Enterprise Applications',
+      desc: "Design, develop, and enhance enterprise APIs and RESTful web services using Java, Spring Boot, and microservices architecture to support critical business applications. Participate in the software development life cycle, including requirements analysis, design, testing, deployment, and production support. Perform code reviews, debugging, and unit testing to ensure coding standards and application reliability. Design and implement scalable integration solutions enabling secure communication between enterprise applications and external systems, and develop reusable service components. Manage production support, including incident resolution and root cause analysis, and create Splunk dashboards to monitor performance while collaborating with cross-functional teams. Bachelor's degree in Science, Technology, or Engineering (any) with 5 years of experience in the job offered or related occupation is required. Work location: Cedar Park, TX and various unanticipated locations throughout the U.S."
+    },
+    {
+      title: 'Campaign Analysts',
+      type: 'Full-Time / Permanent',
+      location: 'Cedar Park, TX & Various U.S. Locations',
+      vertical: 'Marketing Analytics',
+      desc: "Evaluate, optimize, and report on marketing campaign performance across digital channels to improve customer engagement and effectiveness. Monitor KPIs and prepare performance reports. Analyze historical campaign data, audience behavior, and targeting effectiveness to generate actionable insights. Create and manage audience segmentation criteria and requirement documents to support targeted campaigns. Troubleshoot campaign issues, validate workflows, and collaborate with cross-functional teams to ensure smooth execution. Perform audience data validation and support Snowflake database integration with SAS platforms, and support migration of campaigns between Adobe Campaign Classic, Adobe Tactical/Strategic Campaign, and Salesforce Marketing Cloud, including testing, mapping, and deployment. Master's degree in Science, Technology, or Engineering (any); Computer Applications is required. Work location: Cedar Park, TX and various unanticipated locations throughout the U.S."
+    },
+    {
       title: 'Senior AWS DevOps Architect',
       type: 'Contract (12 Months)',
       location: 'Remote (US/Canada)',

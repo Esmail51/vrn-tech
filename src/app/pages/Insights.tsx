@@ -76,7 +76,7 @@ export default function Insights() {
 
                 {/* Description */}
                 <p className="text-sm text-slate-600 line-clamp-3 leading-relaxed mb-6 font-light">
-                  {article.description}
+                  {article.excerpt ?? article.description}
                 </p>
 
                 {/* Footer / Author */}

@@ -420,7 +420,7 @@ export default function Company() {
                     </Link>
                   </h3>
                   <p className="text-sm text-slate-500 font-light line-clamp-3 mb-6">
-                    {article.description}
+                    {article.excerpt ?? article.description}
                   </p>
                 </div>
 
