@@ -44,9 +44,9 @@ export default function ArticleDetail() {
   }
 
   return (
-    <div className="pt-28 pb-0 min-h-screen bg-white text-[#1E293B]">
+    <div className="pb-0 min-h-screen bg-white text-[#1E293B]">
       {/* ─── Hero (Exact Match to Client Design) ─── */}
-      <section className="relative bg-[#0F172A] text-white px-6 sm:px-10 py-16 sm:py-20 overflow-hidden">
+      <section className="relative bg-[#0F172A] text-white px-6 sm:px-10 pt-36 sm:pt-40 pb-16 sm:pb-20 overflow-hidden">
         {/* Subtle circle watermark in top right */}
         <div
           aria-hidden="true"
